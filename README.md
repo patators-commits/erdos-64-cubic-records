@@ -1,7 +1,11 @@
 # Erdős Problem #64 (Power-of-Two Cycles): Explicit Cubic Witness Graphs for $f(5) \le 378$ and $f(6) \le 8\,980$
 
+[![Palomar PALOMAR-2026-12-21-000018](https://data.palomar-registry.org/badges/PALOMAR-2026-12-21-000018.svg)](https://palomar-registry.org/entry.html?id=PALOMAR-2026-12-21-000018&version=1)
+[![Palomar PALOMAR-2026-12-21-000019](https://data.palomar-registry.org/badges/PALOMAR-2026-12-21-000019.svg)](https://palomar-registry.org/entry.html?id=PALOMAR-2026-12-21-000019&version=1)
+
 **Author:** Aleksei Voskresenskii (ORCID [`0009-0001-8385-9704`](https://orcid.org/0009-0001-8385-9704))  
-**Companion Lean 4 (`v4.37.0`) Structural Formalization:** [`PALOMAR-2026-12-21-000019`](https://palomar-registry.org/entry.html?id=PALOMAR-2026-12-21-000019) ([`patators-commits/erdos-64-structural`](https://github.com/patators-commits/erdos-64-structural))
+**Pure-Kernel Lean 4 (`v4.37.0`) Extremal Formalization:** [`PALOMAR-2026-12-21-000018`](https://palomar-registry.org/entry.html?id=PALOMAR-2026-12-21-000018&version=1) ([`patators-commits/erdos-64-extremal-records`](https://github.com/patators-commits/erdos-64-extremal-records))  
+**Companion Lean 4 (`v4.37.0`) Structural Formalization:** [`PALOMAR-2026-12-21-000019`](https://palomar-registry.org/entry.html?id=PALOMAR-2026-12-21-000019&version=1) ([`patators-commits/erdos-64-structural`](https://github.com/patators-commits/erdos-64-structural))
 
 ---
 
