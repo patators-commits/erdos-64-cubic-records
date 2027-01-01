@@ -1,5 +1,6 @@
 # Erdős Problem #64 (Power-of-Two Cycles): Explicit Cubic Witness Graphs for $f(5) \le 378$ and $f(6) \le 8\,980$
 
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25640356.svg)](https://doi.org/10.5281/zenodo.25640356)
 [![Palomar PALOMAR-2026-12-21-000018](https://data.palomar-registry.org/badges/PALOMAR-2026-12-21-000018.svg)](https://palomar-registry.org/entry.html?id=PALOMAR-2026-12-21-000018&version=1)
 [![Palomar PALOMAR-2026-12-21-000019](https://data.palomar-registry.org/badges/PALOMAR-2026-12-21-000019.svg)](https://palomar-registry.org/entry.html?id=PALOMAR-2026-12-21-000019&version=1)
 
